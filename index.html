@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coin Toss 💗</title>
+</head>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f9e8ee, #f37ca6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    width: 350px;
+    padding: 40px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+h1 {
+    color: #d63384;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+p {
+    color: #333;
+    font-size: 16px;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+button {
+    background: #d63384;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a61e61;
+    transform: scale(1.05);
+}
+
+#result {
+    font-weight: bold;
+}
+</style>
+<body>
+    
+<center>
+    <div class="container">
+    <h1>Coin Toss</h1>
+    <p id="result">Press the button to get Head or Tail!🖤</p>
+    <button onclick="tossCoin()">Toss Coin</button>
+    </div>
+</center>
+</body>
+<script src="app.js"></script>
+</html>
